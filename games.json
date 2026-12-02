@@ -100,7 +100,7 @@
     "Name": "Risk.of.Rain.2",
     "AppID": 632360,
     "InstalledBuild": 21587608,
-    "LatestDate": "2026-12-01T18:39:44.350Z"
+    "LatestDate": "2026-12-02T15:27:26.238Z"
   },
   "632470": {
     "Name": "Disco.Elysium",
@@ -288,7 +288,7 @@
     "Name": "TMNT.Shredders.Revenge",
     "AppID": 1361510,
     "InstalledBuild": 15664053,
-    "LatestDate": "2026-12-01T18:40:04.263Z",
+    "LatestDate": "2026-12-02T15:27:54.015Z",
     "Status": "✅ Up-to-date",
     "Rating": 84
   },
@@ -505,9 +505,9 @@
     "Name": "Thronefall",
     "AppID": 2239150,
     "InstalledBuild": 17216593,
-    "LatestDate": "2026-11-19T14:11:09.000Z",
+    "LatestDate": "2026-12-02T15:01:30.000Z",
     "Rating": 96,
-    "LatestBuild": 26731534
+    "LatestBuild": 26979178
   },
   "2273430": {
     "Name": "BlazBlue.Entropy.Effect",
