@@ -100,7 +100,7 @@
     "Name": "Risk.of.Rain.2",
     "AppID": 632360,
     "InstalledBuild": 21587608,
-    "LatestDate": "2026-12-14T09:22:24.832Z"
+    "LatestDate": "2026-12-15T07:20:46.386Z"
   },
   "632470": {
     "Name": "Disco.Elysium",
@@ -129,9 +129,9 @@
     "Name": "Foundation",
     "AppID": 690830,
     "InstalledBuild": 22799197,
-    "LatestDate": "2026-12-10T16:40:04.000Z",
+    "LatestDate": "2026-12-14T15:20:51.000Z",
     "Rating": 84,
-    "LatestBuild": 27266129
+    "LatestBuild": 27324961
   },
   "692850": {
     "Name": "Bloodstained.Ritual.of.the.Night",
@@ -288,7 +288,7 @@
     "Name": "TMNT.Shredders.Revenge",
     "AppID": 1361510,
     "InstalledBuild": 15664053,
-    "LatestDate": "2026-12-14T09:22:54.082Z",
+    "LatestDate": "2026-12-15T07:21:14.833Z",
     "Status": "✅ Up-to-date",
     "Rating": 84
   },
@@ -343,8 +343,8 @@
     "Name": "Frostpunk.2",
     "AppID": 1601580,
     "InstalledBuild": 22715357,
-    "LatestDate": "2026-07-03T12:59:27.000Z",
-    "LatestBuild": 24037022
+    "LatestDate": "2026-12-14T20:58:04.000Z",
+    "LatestBuild": 27391523
   },
   "1621690": {
     "Name": "Core.Keeper",
@@ -472,9 +472,9 @@
     "Name": "Magicraft",
     "AppID": 2103140,
     "InstalledBuild": 22934122,
-    "LatestDate": "2026-12-11T12:39:02.000Z",
+    "LatestDate": "2026-12-15T03:30:57.000Z",
     "Rating": 92,
-    "LatestBuild": 27315887
+    "LatestBuild": 27400515
   },
   "2114740": {
     "Name": "Blasphemous.2",
