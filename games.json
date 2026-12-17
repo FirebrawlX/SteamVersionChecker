@@ -100,15 +100,15 @@
     "Name": "Risk.of.Rain.2",
     "AppID": 632360,
     "InstalledBuild": 21587608,
-    "LatestDate": "2026-12-17T10:46:49.218Z"
+    "LatestDate": "2026-12-17T17:03:58.144Z"
   },
   "632470": {
     "Name": "Disco.Elysium",
     "AppID": 632470,
     "InstalledBuild": 21464562,
-    "LatestDate": "2026-07-01T11:30:32.000Z",
+    "LatestDate": "2026-12-17T10:53:31.000Z",
     "Rating": 97,
-    "LatestBuild": 23980936
+    "LatestBuild": 26155564
   },
   "653530": {
     "Name": "Return.of.the.Obra.Dinn",
@@ -265,9 +265,9 @@
     "Name": "Astral.Ascent",
     "AppID": 1280930,
     "InstalledBuild": 22399636,
-    "LatestDate": "2026-10-11T17:23:48.000Z",
+    "LatestDate": "2026-12-17T15:15:50.000Z",
     "Rating": 86,
-    "LatestBuild": 25866301
+    "LatestBuild": 27475314
   },
   "1313140": {
     "Name": "Cult.of.the.Lamb",
@@ -288,7 +288,7 @@
     "Name": "TMNT.Shredders.Revenge",
     "AppID": 1361510,
     "InstalledBuild": 15664053,
-    "LatestDate": "2026-12-17T10:47:15.629Z",
+    "LatestDate": "2026-12-17T17:04:25.346Z",
     "Status": "✅ Up-to-date",
     "Rating": 84
   },
